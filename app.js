@@ -51,9 +51,10 @@
 
 
 //5.querySelectorAll with ID
-let p=document.querySelectorAll('#l1');
-console.log(p)
-p[0].style.color='red'
+// let p=document.querySelectorAll('#l1');
+// console.log(p)
+// p[0].style.color='red'
+
 
 
 
